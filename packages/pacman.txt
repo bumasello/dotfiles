@@ -10,6 +10,7 @@ fzf
 gedit
 git
 github-cli
+helix
 jdk21-openjdk
 jdk25-openjdk
 less
