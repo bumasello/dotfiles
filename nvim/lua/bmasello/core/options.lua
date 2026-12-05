@@ -1,4 +1,7 @@
 local opt = vim.opt -- for conciseness
+
+-- sem pynvim instalado, procurar o provider só custa ~470ms a cada .py aberto
+vim.g.loaded_python3_provider = 0
 -- line numbers
 opt.relativenumber = true -- show relative line numbers
 opt.number = true -- shows absolute line number on cursor line (when relative number is on)
